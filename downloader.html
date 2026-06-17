@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Image Downloader Helper</title>
+</head>
+<body>
+    <h1>AURA Image Downloader Helper</h1>
+    <p>This page is used by the agent to download images and convert them to base64.</p>
+    <script>
+        async function getBase64(url) {
+            const res = await fetch(url);
+            const blob = await res.blob();
+            return new Promise((resolve) => {
+                const reader = new FileReader();
+                reader.onloadend = () => resolve(reader.result.split(',')[1]);
+                reader.readAsDataURL(blob);
+            });
+        }
+        window.downloadImages = async () => {
+            const urls = {
+                hero: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop',
+                product: 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop',
+                story: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=800&auto=format&fit=crop',
+                environment: 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop',
+                blog: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop'
+            };
+            const results = {};
+            for (const [key, url] of Object.entries(urls)) {
+                console.log('Fetching', key);
+                results[key] = await getBase64(url);
+            }
+            console.log('All images converted');
+            return results;
+        };
+    </script>
+</body>
+</html>

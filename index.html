@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURA by Jun Wei Liu | 精品咖啡廳</title>
+    <meta name="description" content="AURA 精品咖啡廳 - 每一滴都是靈魂與土地的低語。提供精品手沖咖啡、自家烘焙咖啡豆、精緻甜點與溫馨店內環境。">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Premium Navigation Bar -->
+    <header class="main-header">
+        <div class="logo">
+            <a href="#home" class="nav-link-logo">
+                <span class="brand-title">AURA</span>
+                <span class="brand-sub">BY JUN WEI LIU</span>
+            </a>
+        </div>
+        <nav class="nav-menu">
+            <a href="#home" class="nav-item active" data-page="home">首頁</a>
+            <a href="#about" class="nav-item" data-page="about">品牌故事</a>
+            <a href="#menu" class="nav-item" data-page="menu">咖啡與菜單</a>
+            <a href="#blog" class="nav-item" data-page="blog">咖啡知識</a>
+            <a href="#contact" class="nav-item" data-page="contact">門市資訊</a>
+        </nav>
+        <div class="mobile-nav-toggle">
+            <i class="fa-solid fa-bars-staggered"></i>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-overlay"></div>
+    <div class="mobile-nav-drawer">
+        <div class="drawer-header">
+            <a href="#home" class="nav-link-logo">
+                <span class="brand-title">AURA</span>
+                <span class="brand-sub">BY JUN WEI LIU</span>
+            </a>
+            <div class="drawer-close"><i class="fa-solid fa-xmark"></i></div>
+        </div>
+        <nav class="mobile-menu">
+            <a href="#home" class="mobile-nav-item active" data-page="home">首頁</a>
+            <a href="#about" class="mobile-nav-item" data-page="about">品牌故事</a>
+            <a href="#menu" class="mobile-nav-item" data-page="menu">咖啡與菜單</a>
+            <a href="#blog" class="mobile-nav-item" data-page="blog">咖啡知識</a>
+            <a href="#contact" class="mobile-nav-item" data-page="contact">門市資訊</a>
+        </nav>
+    </div>
+
+    <!-- Main Content Containers -->
+    <main class="page-container">
+
+        <!-- PAGE 1: HOME -->
+        <section id="home" class="page-section active">
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <div class="hero-bg" id="hero-bg-el"></div>
+                <div class="hero-overlay"></div>
+                <div class="hero-content">
+                    <h2 class="animate-fade-up">AURA SPECIALTY COFFEE</h2>
+                    <p class="animate-fade-up-delayed">每一滴，都是靈魂與土地的低語</p>
+                    <a href="#menu" class="btn btn-primary animate-fade-up-btn" onclick="navigateToPage('menu')">探索今日手沖 <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <div class="scroll-indicator">
+                    <span>SCROLL DOWN</span>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+
+            <!-- Latest News (最新消息) -->
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">What's New</span>
+                    <h3 class="section-title">最新消息</h3>
+                    <div class="header-line"></div>
+                </div>
+                <div class="news-grid">
+                    <div class="news-card glass-panel animate-on-scroll">
+                        <div class="news-tag">新品上市</div>
+                        <h4 class="news-title">夏季限定冷萃系列：探索「瑰夏冷萃」的熱帶風情</h4>
+                        <p class="news-desc">選用巴拿馬瑰夏（Geisha）經過 18 小時低溫慢速萃取，帶來清晰的水蜜桃、佛手柑與精緻茉莉花香，完美消暑。</p>
+                        <span class="news-date">2026.06.15</span>
+                    </div>
+                    <div class="news-card glass-panel animate-on-scroll">
+                        <div class="news-tag">品牌殊榮</div>
+                        <h4 class="news-title">榮獲 2026 世界烘豆大賽 (WCRC) 台灣區冠軍</h4>
+                        <p class="news-desc">烘豆大師 Jun Wei Liu 帶領 AURA 烘豆團隊，以獨創的「低溫雙重厭氧發酵烘焙曲線」，成功奪下 WCRC 全國金獎殊榮！</p>
+                        <span class="news-date">2026.06.01</span>
+                    </div>
+                    <div class="news-card glass-panel animate-on-scroll">
+                        <div class="news-tag">課程體驗</div>
+                        <h4 class="news-title">七月份「居家手沖咖啡工作坊」正式開放報名</h4>
+                        <p class="news-desc">想在晨光中沖煮出一杯風味明亮的咖啡嗎？烘豆大師親授，從水溫、研磨度到注水手法，一步步帶您掌握關鍵訣竅。</p>
+                        <span class="news-date">2026.05.28</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hot Sellers Carousel (熱賣商品輪播) -->
+            <div class="section-container bg-dark-tint">
+                <div class="section-header">
+                    <span class="section-subtitle">Hot Sellers</span>
+                    <h3 class="section-title">熱賣推薦</h3>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="carousel-wrapper">
+                    <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="carousel-track-container">
+                        <div class="carousel-track">
+                            <!-- Product 1 -->
+                            <div class="product-card glass-panel">
+                                <div class="product-img-wrapper">
+                                    <img src="assets/product.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop';" alt="AURA House Blend">
+                                    <span class="product-badge">熱銷冠軍</span>
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">AURA 經典微光配方豆</h4>
+                                    <div class="product-meta">衣索比亞 & 哥倫比亞 | 中淺焙</div>
+                                    <p class="product-notes">風味：柑橘、榛果糖漿、紅豆甜香與絲滑可可餘韻</p>
+                                    <div class="product-footer">
+                                        <span class="product-price">NT$ 480 <small>/ 200g</small></span>
+                                        <button class="btn btn-icon-only"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product 2 -->
+                            <div class="product-card glass-panel">
+                                <div class="product-img-wrapper">
+                                    <img src="assets/product.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop';" alt="Ethiopia Yirgacheffe">
+                                    <span class="product-badge">單品推薦</span>
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">衣索比亞 耶加雪菲 歌迪貝</h4>
+                                    <div class="product-meta">Gedeo 產區 | 水洗 | 淺焙</div>
+                                    <p class="product-notes">風味：茉莉花香、檸檬皮、白桃甜感與清脆綠茶餘韻</p>
+                                    <div class="product-footer">
+                                        <span class="product-price">NT$ 520 <small>/ 200g</small></span>
+                                        <button class="btn btn-icon-only"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product 3 -->
+                            <div class="product-card glass-panel">
+                                <div class="product-img-wrapper">
+                                    <img src="assets/product.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop';" alt="Panama Geisha">
+                                    <span class="product-badge">限量尊爵</span>
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">巴拿馬 翡翠莊園 瑰夏 (Geisha)</h4>
+                                    <div class="product-meta">波奎特產區 | 日曬 | 極淺焙</div>
+                                    <p class="product-notes">風味：佛手柑、香檳葡萄、玫瑰花茶與高雅溫和果酸</p>
+                                    <div class="product-footer">
+                                        <span class="product-price">NT$ 980 <small>/ 100g</small></span>
+                                        <button class="btn btn-icon-only"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Product 4 -->
+                            <div class="product-card glass-panel">
+                                <div class="product-img-wrapper">
+                                    <img src="assets/product.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1559056199-641a0ac8b55e?q=80&w=600&auto=format&fit=crop';" alt="Colombia Pink Bourbon">
+                                    <span class="product-badge">特殊發酵</span>
+                                </div>
+                                <div class="product-info">
+                                    <h4 class="product-name">哥倫比亞 粉紅波旁 雙重厭氧</h4>
+                                    <div class="product-meta">蕙蘭產區 | 雙重發酵 | 淺中焙</div>
+                                    <p class="product-notes">風味：草莓乳酸、水蜜桃汽水、熱帶水果與焦糖布丁</p>
+                                    <div class="product-footer">
+                                        <span class="product-price">NT$ 580 <small>/ 200g</small></span>
+                                        <button class="btn btn-icon-only"><i class="fa-solid fa-plus"></i></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 2: ABOUT US -->
+        <section id="about" class="page-section">
+            <div class="section-container">
+                <!-- Branding Grid -->
+                <div class="about-grid">
+                    <div class="about-text animate-on-scroll">
+                        <div class="section-header align-left">
+                            <span class="section-subtitle">Philosophy</span>
+                            <h3 class="section-title">創辦理念</h3>
+                            <div class="header-line"></div>
+                        </div>
+                        <p class="lead-text">「AURA 代表着咖啡背後所散發的獨特光芒與靈魂氣息。」</p>
+                        <p class="body-text">我們相信，一杯好咖啡不只是一杯飲品，而是一段連結產地、烘豆師與品嚐者的風味旅程。AURA Specialty Coffee 由創辦人暨烘豆大師 Jun Wei Liu 創立於 2022 年秋天，致力於在繁忙的都市核心中，開闢一個讓時間慢下來的角落，為所有熱愛生活與咖啡的靈魂奉上極致風味。</p>
+                        <p class="body-text">我們堅持直接向永續經營的小農採購咖啡生豆，確保生產鏈上的每個人都得到公平對待，並且讓每一顆咖啡豆所蘊含的故事都能完整地傳遞給您。</p>
+                    </div>
+                    <div class="about-img-wrapper animate-on-scroll">
+                        <img src="assets/story.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=800&auto=format&fit=crop';" alt="Barista pouring coffee">
+                        <div class="img-deco-border"></div>
+                    </div>
+                </div>
+
+                <!-- Roasting Section -->
+                <div class="about-grid reverse">
+                    <div class="about-text animate-on-scroll">
+                        <div class="section-header align-left">
+                            <span class="section-subtitle">Craftsmanship</span>
+                            <h3 class="section-title">自家烘焙與堅持</h3>
+                            <div class="header-line"></div>
+                        </div>
+                        <p class="lead-text">「順應豆性，精準控火，尋找最佳爆點。」</p>
+                        <p class="body-text">AURA 所有的單品豆皆由 Jun Wei Liu 親自進行小量烘焙與監製。Jun Wei Liu 每日帶領團隊杯測，針對每批生豆的產地、處理法及當日氣候，微調熱風比、爐溫曲線與風門參數。</p>
+                        <p class="body-text">我們追求的不是焦糖化的厚重苦甜，而是保留咖啡本身明亮優雅的酸質、產地獨特的水果香氣與乾淨溫潤的餘韻。唯有如此，才能將產地純淨的靈魂氣息發揮得淋漓盡致。</p>
+                    </div>
+                    <div class="about-img-wrapper animate-on-scroll">
+                        <img src="assets/blog.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop';" alt="Coffee roasting gear">
+                        <div class="img-deco-border"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Space Gallery (店內環境介紹) -->
+            <div class="section-container bg-dark-tint">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Space</span>
+                    <h3 class="section-title">店內環境介紹</h3>
+                    <div class="header-line"></div>
+                </div>
+                <p class="section-desc">結合清水模、暖色木質與柔和懸吊金屬燈飾，營造出充滿現代禪意與極簡美學的舒適環境。在這裡，您可以獨處閱讀，亦可與吧台咖啡師交流風味心得。</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item glass-panel animate-on-scroll">
+                        <img src="assets/environment.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop';" alt="Cozy cafe corner">
+                        <div class="gallery-overlay">
+                            <span>微光角落 - 適合閱讀與獨處的靜謐角落</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-panel animate-on-scroll">
+                        <img src="assets/hero.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop';" alt="Bar counter view">
+                        <div class="gallery-overlay">
+                            <span>互動吧台 - 現場近距離欣賞手沖職人工藝</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item glass-panel animate-on-scroll">
+                        <img src="assets/environment.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000&auto=format&fit=crop';" alt="Sunlight table">
+                        <div class="gallery-overlay">
+                            <span>陽光灑落 - 伴隨午後暖陽飄出的陣陣咖啡香</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 3: MENU -->
+        <section id="menu" class="page-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Our Menu</span>
+                    <h3 class="section-title">咖啡豆與菜單介紹</h3>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Menu Tabs Filter -->
+                <div class="menu-tabs">
+                    <button class="menu-tab-btn active" data-filter="hand-drip">手沖單品咖啡</button>
+                    <button class="menu-tab-btn" data-filter="espresso">經典義式咖啡</button>
+                    <button class="menu-tab-btn" data-filter="dessert">精緻甜點與鹹食</button>
+                </div>
+
+                <!-- Menu Grid Container -->
+                <div class="menu-grid">
+                    
+                    <!-- Category 1: Hand Drip (Active by default) -->
+                    <div class="menu-item-card glass-panel show" data-category="hand-drip">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">淺焙</span>
+                            <span class="menu-item-price">NT$ 220</span>
+                        </div>
+                        <h4 class="menu-item-name">衣索比亞 耶加雪菲 歌迪貝</h4>
+                        <p class="menu-item-origin">產地：Gedeo, Ethiopia | 水洗處理法</p>
+                        <p class="menu-item-taste">風味：茉莉花茶香、新鮮黃檸檬皮、蜜桃成熟甜感</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel show" data-category="hand-drip">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">極淺焙</span>
+                            <span class="menu-item-price">NT$ 380</span>
+                        </div>
+                        <h4 class="menu-item-name">巴拿馬 翡翠莊園 瑰夏 Geisha</h4>
+                        <p class="menu-item-origin">產地：Boquete, Panama | 日曬處理法</p>
+                        <p class="menu-item-taste">風味：佛手柑精油香氣、明亮香檳葡萄酸甜、細緻玫瑰餘韻</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel show" data-category="hand-drip">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">中淺焙</span>
+                            <span class="menu-item-price">NT$ 240</span>
+                        </div>
+                        <h4 class="menu-item-name">哥倫比亞 雙重厭氧 粉紅波旁</h4>
+                        <p class="menu-item-origin">產地：Huila, Colombia | 厭氧發酵處理法</p>
+                        <p class="menu-item-taste">風味：草莓乳酸氣息、草莓果醬、細緻太妃糖與水蜜桃乾</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel show" data-category="hand-drip">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">中焙</span>
+                            <span class="menu-item-price">NT$ 200</span>
+                        </div>
+                        <h4 class="menu-item-name">肯亞 奈里 奇安布處理廠</h4>
+                        <p class="menu-item-origin">產地：Nyeri, Kenya | 雙重水洗處理法</p>
+                        <p class="menu-item-taste">風味：明亮黑醋栗果酸、小紅莓、黑糖甜感與雪松香氣</p>
+                    </div>
+
+                    <!-- Category 2: Espresso -->
+                    <div class="menu-item-card glass-panel" data-category="espresso">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">經典</span>
+                            <span class="menu-item-price">NT$ 150</span>
+                        </div>
+                        <h4 class="menu-item-name">拿鐵咖啡 Cafe Latte</h4>
+                        <p class="menu-item-origin">選用 AURA 經典配方豆與小農鮮乳</p>
+                        <p class="menu-item-taste">風味：榛果巧克力、太妃糖、口感圓潤絲滑且甜感飽滿</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="espresso">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">濃郁</span>
+                            <span class="menu-item-price">NT$ 140</span>
+                        </div>
+                        <h4 class="menu-item-name">澳式馥芮白 Flat White</h4>
+                        <p class="menu-item-origin">使用 Ristretto 雙份極短濃縮與極薄奶泡</p>
+                        <p class="menu-item-taste">風味：更強烈的咖啡核桃香氣、滑順平衡、乳香清甜</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="espresso">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">特調</span>
+                            <span class="menu-item-price">NT$ 170</span>
+                        </div>
+                        <h4 class="menu-item-name">西西里檸檬氣泡咖啡</h4>
+                        <p class="menu-item-origin">屏東有機綠檸檬汁、氣泡水與精選濃縮咖啡</p>
+                        <p class="menu-item-taste">風味：清新檸檬皮香、微酸沁涼氣泡感與焦糖甜感交織</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="espresso">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">人氣</span>
+                            <span class="menu-item-price">NT$ 160</span>
+                        </div>
+                        <h4 class="menu-item-name">髒咖啡 Dirty Coffee</h4>
+                        <p class="menu-item-origin">冰鎮醇厚鮮乳緩慢倒入雙份濃縮咖啡，不加冰塊</p>
+                        <p class="menu-item-taste">風味：感受前兩口濃郁核桃香，與最後冰熱融合的可可層次</p>
+                    </div>
+
+                    <!-- Category 3: Dessert -->
+                    <div class="menu-item-card glass-panel" data-category="dessert">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">招牌甜點</span>
+                            <span class="menu-item-price">NT$ 180</span>
+                        </div>
+                        <h4 class="menu-item-name">威士忌微醺提拉米蘇</h4>
+                        <p class="menu-item-origin">自製手指餅乾浸泡濃縮咖啡與蘇格蘭單一麥芽威士忌</p>
+                        <p class="menu-item-taste">風味：馬斯卡彭起司奶香、可可粉、迷人微醺酒香與咖啡香</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="dessert">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">限量</span>
+                            <span class="menu-item-price">NT$ 160</span>
+                        </div>
+                        <h4 class="menu-item-name">靜岡抹茶千層蛋糕</h4>
+                        <p class="menu-item-origin">24層薄手工蛋皮與靜岡抹茶卡士達交疊</p>
+                        <p class="menu-item-taste">風味：茶香甘醇微苦、滑順細緻、甜而不膩</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="dessert">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">熱烤</span>
+                            <span class="menu-item-price">NT$ 140</span>
+                        </div>
+                        <h4 class="menu-item-name">黑糖焦糖胡桃肉桂捲</h4>
+                        <p class="menu-item-origin">每日現烤，裹入濃郁肉桂粉與手工黑糖漿</p>
+                        <p class="menu-item-taste">風味：酥脆外皮、鬆軟麵包體、飽滿胡桃脆感與焦糖肉桂香</p>
+                    </div>
+
+                    <div class="menu-item-card glass-panel" data-category="dessert">
+                        <div class="menu-item-header">
+                            <span class="menu-item-badge">鹹食</span>
+                            <span class="menu-item-price">NT$ 200</span>
+                        </div>
+                        <h4 class="menu-item-name">松露起司野菇熱壓三明治</h4>
+                        <p class="menu-item-origin">鮮美綜合蕈菇、義大利黑松露醬、馬扎瑞拉起司</p>
+                        <p class="menu-item-taste">風味：濃郁松露香、牽絲起司鹹香與麥香酥脆吐司</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 4: BLOG -->
+        <section id="blog" class="page-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Coffee Knowledge</span>
+                    <h3 class="section-title">咖啡知識與部落格</h3>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Blog Card 1 -->
+                    <div class="blog-card glass-panel animate-on-scroll">
+                        <div class="blog-img-container">
+                            <img src="assets/blog.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=800&auto=format&fit=crop';" alt="Brewing guide v60">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-tag">沖煮指南</span>
+                            <h4 class="blog-card-title">極致手沖：V60 沖煮參數與黃金水比完全解析</h4>
+                            <p class="blog-card-desc">手沖咖啡是一門平衡的藝術。本文將為您拆解從研磨度、注水水溫、手法段數到最關鍵的粉水比例關係，讓您在家也能沖煮出如同 AURA 店內般乾淨透亮的完美單品風味...</p>
+                            <div class="blog-card-footer">
+                                <span class="blog-read-time"><i class="fa-regular fa-clock"></i> 閱讀約 5 分鐘</span>
+                                <button class="btn btn-text read-more-btn" data-post="post-1">閱讀全文 <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Blog Card 2 -->
+                    <div class="blog-card glass-panel animate-on-scroll">
+                        <div class="blog-img-container">
+                            <img src="assets/story.jpg" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=800&auto=format&fit=crop';" alt="Origin plan">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-tag">產地故事</span>
+                            <h4 class="blog-card-title">探尋尋豆之旅：衣索比亞的「紅櫻桃計畫」與小農關懷</h4>
+                            <p class="blog-card-desc">在極致香氣的背後，是產地農民無數汗水的累積。AURA 本季採購的衣索比亞豆，源自一項名為「Operation Cherry Red」的紅櫻桃計畫。這是一場追求100%全熟紅櫻桃採收的品質革新...</p>
+                            <div class="blog-card-footer">
+                                <span class="blog-read-time"><i class="fa-regular fa-clock"></i> 閱讀約 6 分鐘</span>
+                                <button class="btn btn-text read-more-btn" data-post="post-2">閱讀全文 <i class="fa-solid fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Modals (Articles Content) -->
+            <div id="blog-modal" class="modal-overlay">
+                <div class="modal-content glass-panel">
+                    <div class="modal-close"><i class="fa-solid fa-xmark"></i></div>
+                    <div class="modal-body">
+                        <!-- Dynamic content injected here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PAGE 5: CONTACT & LOCATION -->
+        <section id="contact" class="page-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-subtitle">Find Us</span>
+                    <h3 class="section-title">門市資訊與聯絡</h3>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Left: Contact Details & Map -->
+                    <div class="contact-info-column animate-on-scroll">
+                        <h4 class="contact-sub-title">AURA SPECIALTY COFFEE</h4>
+                        
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div class="detail-text">
+                                <h5>店面地址</h5>
+                                <p>台北市大安區精品咖啡街 88 號 1 樓 (捷運大安站 3 號出口步行 5 分鐘)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div class="detail-text">
+                                <h5>營業時間</h5>
+                                <p>週一 至 週五 : 08:30 – 18:30</p>
+                                <p>週六 與 週日 : 09:00 – 19:30</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-detail-item">
+                            <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div class="detail-text">
+                                <h5>聯絡電話 & 信箱</h5>
+                                <p>+886 (02) 2734-5678</p>
+                                <p>contact@auracoffee.com</p>
+                            </div>
+                        </div>
+
+                        <!-- Map Styled Placeholder (Dark Mode styled) -->
+                        <div class="map-container glass-panel">
+                            <div class="map-placeholder">
+                                <div class="map-glow"></div>
+                                <i class="fa-solid fa-map-location-dot map-icon"></i>
+                                <span>GOOGLE MAP 載入中 (大安區精品咖啡街 88 號)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Contact Form -->
+                    <div class="contact-form-column glass-panel animate-on-scroll">
+                        <h4 class="form-title">與我們分享您的風味心聲</h4>
+                        <p class="form-subtitle">不論是尋豆採購、合作提案或沖煮心得分享，都歡迎填寫下方表單與我們聯絡。</p>
+                        
+                        <form id="feedback-form" novalidate>
+                            <div class="input-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">您的姓名 Name</label>
+                                <span class="validation-message">姓名為必填欄位</span>
+                            </div>
+
+                            <div class="input-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">電子信箱 Email</label>
+                                <span class="validation-message">請填寫正確的電子信箱格式</span>
+                            </div>
+
+                            <div class="input-group">
+                                <textarea id="form-message" required rows="5" placeholder=" "></textarea>
+                                <label for="form-message">您的訊息與建議 Message</label>
+                                <span class="validation-message">訊息內容不能為空</span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>送出訊息</span>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <!-- Form Submission Success State overlay -->
+                        <div class="form-success-overlay">
+                            <div class="success-content">
+                                <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <h4>訊息已送出，謝謝您！</h4>
+                                <p>我們的團隊將會在 24 小時內與您聯繫。祝您今天也有美好的咖啡相伴！</p>
+                                <button class="btn btn-secondary btn-close-success">關閉</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <span class="brand-title">AURA</span>
+                <span class="brand-sub" style="display: block; margin-bottom: 10px;">BY JUN WEI LIU</span>
+                <p>探索世界冠軍烘豆師 Jun Wei Liu 的極致手沖與自家烘焙曲線，為您的日常注入一縷優雅靈魂光芒。</p>
+            </div>
+            <div class="footer-links">
+                <h5>快速連結</h5>
+                <ul>
+                    <li><a href="#home" onclick="navigateToPage('home')">首頁</a></li>
+                    <li><a href="#about" onclick="navigateToPage('about')">品牌故事</a></li>
+                    <li><a href="#menu" onclick="navigateToPage('menu')">咖啡與菜單</a></li>
+                    <li><a href="#blog" onclick="navigateToPage('blog')">咖啡知識</a></li>
+                    <li><a href="#contact" onclick="navigateToPage('contact')">門市資訊</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h5>關注我們</h5>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AURA by Jun Wei Liu. All Rights Reserved. Designed for Excellence.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
